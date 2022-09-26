@@ -12,6 +12,8 @@ CAN tranceiver: SN65HVD230 based board
 
 
 # Test data
+Connected to inverter with battery configured as Li-ion but without power wirings. Only CAN bus connection.
+
 ## Inverter display:
 
 ![IMG_20220926_184729](https://user-images.githubusercontent.com/21978232/192346109-a937c2eb-0627-4b03-b101-a5064ce8df4a.jpg)
